@@ -1,0 +1,6 @@
+@CodeAlpha_JobBoardPlatform_HostAddress = http://localhost:5173
+
+GET {{CodeAlpha_JobBoardPlatform_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
